@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="./main.ts"></script>
+    <title>COIS-4480H Assignment 4 - Race Track Simulator - Yash Patel</title>
+    <style>
+        .game { position: relative; }
+        #hud { position: absolute; left: 10px; top: 8px; padding: 4px 10px; background: rgba(0,0,0,0.55);
+               color: #fff; font: 16px system-ui, sans-serif; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <div class="game">
+        <canvas width="800" height="540"></canvas>
+        <div id="hud"></div>
+    </div>
+
+    <form class="menu" onsubmit="return false">
+        <p><b>Race track simulator</b></p>
+        <hr>
+        <p><b>↑ / W</b> accelerate</p>
+        <p><b>↓ / S</b> brake / reverse</p>
+        <p><b>← → / A D</b> steer</p>
+        <p><b>C</b> change camera · <b>R</b> restart</p>
+        <hr>
+        <p>
+            <label for="rival">Computer car (blue)</label>
+            <input id="rival" type="checkbox" checked>
+        </p>
+        <p>
+            <label for="auto">Autopilot for my car</label>
+            <input id="auto" type="checkbox">
+        </p>
+        <hr>
+        <p>
+            <button id="camera" type="button">Change camera</button>
+            <button id="reset" type="button">Restart</button>
+        </p>
+    </form>
+</body>
+</html>
